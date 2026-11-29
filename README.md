@@ -41,6 +41,25 @@
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
+### 📐 Mathematics & Statistics
+
+![Mathematics](https://img.shields.io/badge/Mathematics-2E86C1?style=for-the-badge&logo=theconversation&logoColor=white)
+![Statistics](https://img.shields.io/badge/Statistics-6C3483?style=for-the-badge&logo=googleanalytics&logoColor=white)
+![Probability](https://img.shields.io/badge/Probability-16A085?style=for-the-badge)
+![Linear Algebra](https://img.shields.io/badge/Linear_Algebra-2874A6?style=for-the-badge)
+![Calculus](https://img.shields.io/badge/Calculus-D35400?style=for-the-badge)
+![Differential Equations](https://img.shields.io/badge/Differential_Equations-8E44AD?style=for-the-badge)
+![Descriptive Statistics](https://img.shields.io/badge/Descriptive_Statistics-117A65?style=for-the-badge)
+![Inferential Statistics](https://img.shields.io/badge/Inferential_Statistics-884EA0?style=for-the-badge)
+![Hypothesis Testing](https://img.shields.io/badge/Hypothesis_Testing-C0392B?style=for-the-badge)
+![Correlation](https://img.shields.io/badge/Correlation-2980B9?style=for-the-badge)
+![Regression](https://img.shields.io/badge/Regression-CA6F1E?style=for-the-badge)
+![ANOVA](https://img.shields.io/badge/ANOVA-7D3C98?style=for-the-badge)
+![Sampling](https://img.shields.io/badge/Sampling-148F77?style=for-the-badge)
+![Distributions](https://img.shields.io/badge/Probability_Distributions-34495E?style=for-the-badge)
+![Time Series](https://img.shields.io/badge/Time_Series_Analysis-1F618D?style=for-the-badge)
+![Optimization](https://img.shields.io/badge/Optimization-BA4A00?style=for-the-badge)
+
 ---
 
 ## 🛠️ Development Tools
@@ -116,6 +135,6 @@ Data-Analytics/
 
 **Learn Data • Discover Insights • Make Better Decisions**
 
-<img src="./color_changing_wave.gif" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,100:00CFFF&height=120&section=footer" />
 
 </div>
